@@ -1,0 +1,38 @@
+.venv/
+.env
+.DS_Store
+__pycache__/
+*.pyc
+# generated media / large assets
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.m4v
+*.png
+*.webp
+preview_*.png
+# model weights (auto-downloaded)
+*.pt
+# generated reports
+*.xlsx
+# extracted frames for labeling
+frames/
+*.jpg
+*.jpeg
+# training datasets (source of truth is Roboflow)
+dataset/
+# local training runs
+runs/
+# source archives / reference docs (kept locally, not in git)
+*.zip
+*.pdf
+# scratch screenshots
+Screenshot*
+# but DO commit README/doc images (public sample only — no client footage)
+!docs/images/*.png
+!docs/images/*.jpg
+!docs/images/*.jpeg
+
+# README demo video (committed so the link works)
+!docs/miami_demo.mp4

@@ -1,0 +1,9 @@
+# Vehicle detection pipeline dependencies
+# Install: pip install -r requirements.txt
+inference-sdk        # Roboflow hosted inference (--backend roboflow)
+supervision          # tracking, zones, annotation
+ultralytics          # local YOLO detection + training (--backend yolo)
+opencv-python        # video I/O and drawing
+openpyxl             # per-lane Excel export
+python-dotenv        # .env loading (RTSP_URL, ROBOFLOW_API_KEY)
+numpy
